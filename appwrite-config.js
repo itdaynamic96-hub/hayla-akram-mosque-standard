@@ -4,6 +4,7 @@ window.MOSQUE_APPWRITE_CONFIG = {
   projectId: "6b0419d80025c3eb9434",
   databaseId: "6b041d590028b371b760",
   tableId: "site_content",
+  donationTableId: "donation_submissions",
   adminTeamId: "mosque20_admins",
   storageBucketId: "mosque20_media"
 };
